@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trading Academy — Scalper IDX</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- SIDEBAR (desktop) -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon"><i class="ti ti-chart-candle"></i></div>
+      <div class="logo-text">
+        <span class="logo-main">Trading</span>
+        <span class="logo-sub">Academy</span>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <button class="nav-item active" data-page="indikator">
+        <i class="ti ti-chart-line"></i><span>Indikator</span>
+      </button>
+      <button class="nav-item" data-page="kombinator">
+        <i class="ti ti-layers-intersect"></i><span>Signal Kombinator</span>
+      </button>
+      <button class="nav-item" data-page="rr">
+        <i class="ti ti-calculator"></i><span>R/R Kalkulator</span>
+      </button>
+      <button class="nav-item" data-page="candlestick">
+        <i class="ti ti-candle"></i><span>Pola Candlestick</span>
+      </button>
+      <button class="nav-item" data-page="rules">
+        <i class="ti ti-list-check"></i><span>Golden Rules</span>
+      </button>
+      <button class="nav-item" data-page="quiz">
+        <i class="ti ti-brain"></i><span>Quiz</span>
+      </button>
+      <button class="nav-item" data-page="glossary">
+        <i class="ti ti-book"></i><span>Glosarium</span>
+      </button>
+    </nav>
+    <div class="sidebar-badge">
+      <span class="badge-dot"></span>IDX Scalper Pro
+    </div>
+  </aside>
+
+  <!-- MOBILE HEADER -->
+  <header class="mobile-header">
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <i class="ti ti-menu-2"></i>
+    </button>
+    <div class="mobile-logo">
+      <i class="ti ti-chart-candle"></i> Trading Academy
+    </div>
+    <div style="width:40px"></div>
+  </header>
+
+  <!-- MOBILE DRAWER OVERLAY -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- MOBILE DRAWER -->
+  <div class="drawer" id="drawer">
+    <div class="drawer-header">
+      <div class="logo-icon small"><i class="ti ti-chart-candle"></i></div>
+      <span>Trading Academy</span>
+      <button class="drawer-close" id="drawerClose"><i class="ti ti-x"></i></button>
+    </div>
+    <nav class="drawer-nav">
+      <button class="nav-item active" data-page="indikator">
+        <i class="ti ti-chart-line"></i><span>Indikator</span>
+      </button>
+      <button class="nav-item" data-page="kombinator">
+        <i class="ti ti-layers-intersect"></i><span>Signal Kombinator</span>
+      </button>
+      <button class="nav-item" data-page="rr">
+        <i class="ti ti-calculator"></i><span>R/R Kalkulator</span>
+      </button>
+      <button class="nav-item" data-page="candlestick">
+        <i class="ti ti-candle"></i><span>Pola Candlestick</span>
+      </button>
+      <button class="nav-item" data-page="rules">
+        <i class="ti ti-list-check"></i><span>Golden Rules</span>
+      </button>
+      <button class="nav-item" data-page="quiz">
+        <i class="ti ti-brain"></i><span>Quiz</span>
+      </button>
+      <button class="nav-item" data-page="glossary">
+        <i class="ti ti-book"></i><span>Glosarium</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main" id="main">
+
+    <!-- PAGE: INDIKATOR -->
+    <section class="page active" id="page-indikator">
+      <div class="page-header">
+        <h1><i class="ti ti-chart-line"></i> Indikator Teknikal</h1>
+        <p>Pilih indikator untuk mempelajari cara kerjanya secara interaktif</p>
+      </div>
+
+      <div class="ind-grid">
+        <div class="ind-card active" data-ind="rsi">
+          <div class="ind-icon green"><i class="ti ti-activity"></i></div>
+          <div class="ind-label">Indikator 1</div>
+          <div class="ind-name">RSI</div>
+          <div class="ind-desc">Relative Strength Index</div>
+        </div>
+        <div class="ind-card" data-ind="macd">
+          <div class="ind-icon blue"><i class="ti ti-wave-sine"></i></div>
+          <div class="ind-label">Indikator 2</div>
+          <div class="ind-name">MACD</div>
+          <div class="ind-desc">Momentum & Trend</div>
+        </div>
+        <div class="ind-card" data-ind="supertrend">
+          <div class="ind-icon amber"><i class="ti ti-trending-up"></i></div>
+          <div class="ind-label">Indikator 3</div>
+          <div class="ind-name">SuperTrend</div>
+          <div class="ind-desc">Deteksi Arah Trend</div>
+        </div>
+        <div class="ind-card" data-ind="ma">
+          <div class="ind-icon purple"><i class="ti ti-chart-dots"></i></div>
+          <div class="ind-label">Indikator 4</div>
+          <div class="ind-name">Moving Average</div>
+          <div class="ind-desc">EMA 9 / 21 / 50</div>
+        </div>
+        <div class="ind-card" data-ind="bb">
+          <div class="ind-icon pink"><i class="ti ti-arrows-horizontal"></i></div>
+          <div class="ind-label">Indikator 5</div>
+          <div class="ind-name">Bollinger Bands</div>
+          <div class="ind-desc">Upper / Middle / Lower</div>
+        </div>
+        <div class="ind-card" data-ind="volume">
+          <div class="ind-icon teal"><i class="ti ti-chart-bar"></i></div>
+          <div class="ind-label">Indikator 6</div>
+          <div class="ind-name">Volume</div>
+          <div class="ind-desc">Konfirmasi Kekuatan</div>
+        </div>
+      </div>
+
+      <!-- Detail Panels -->
+      <div id="ind-rsi" class="detail-panel active-panel">
+        <div class="panel-title">RSI — Relative Strength Index</div>
+        <div class="panel-sub">Mengukur kecepatan dan kekuatan perubahan harga. Skala 0–100.</div>
+        <div class="rsi-display">
+          <div class="rsi-big" id="rsi-val">50</div>
+          <div id="rsi-status"><span class="pill amber">Netral</span></div>
+        </div>
+        <div class="rsi-track-wrap">
+          <div class="rsi-track">
+            <div class="rsi-seg green-seg">Oversold<br/><small>0–30</small></div>
+            <div class="rsi-seg amber-seg">Netral<br/><small>30–70</small></div>
+            <div class="rsi-seg red-seg">Overbought<br/><small>70–100</small></div>
+          </div>
+          <div class="rsi-needle" id="rsi-needle" style="left:50%"></div>
+        </div>
+        <input type="range" min="0" max="100" value="50" id="rsi-slider" class="slider" />
+        <div class="slider-labels"><span>0</span><span>30</span><span>70</span><span>100</span></div>
+        <div class="signal-grid">
+          <div class="signal-box buy">
+            <div class="signal-title"><i class="ti ti-arrow-up"></i> Sinyal BUY</div>
+            <ul><li>RSI turun ke bawah 30</li><li>Lalu naik kembali ke atas 30</li><li>TP saat RSI di 50–60</li></ul>
+          </div>
+          <div class="signal-box sell">
+            <div class="signal-title"><i class="ti ti-arrow-down"></i> Sinyal SELL</div>
+            <ul><li>RSI naik ke atas 70</li><li>Lalu turun kembali ke bawah 70</li><li>TP saat RSI di 50</li></ul>
+          </div>
+        </div>
+        <table class="data-table">
+          <thead><tr><th>Nilai RSI</th><th>Kondisi</th><th>Aksi</th></tr></thead>
+          <tbody>
+            <tr><td>0 – 30</td><td><span class="pill green">Oversold</span></td><td>Siap-siap BUY</td></tr>
+            <tr><td>30 – 50</td><td><span class="pill amber">Lemah</span></td><td>Hati-hati</td></tr>
+            <tr><td>50 – 70</td><td><span class="pill blue">Kuat</span></td><td>Trend naik</td></tr>
+            <tr><td>70 – 100</td><td><span class="pill red">Overbought</span></td><td>Siap-siap SELL</td></tr>
+          </tbody>
+        </table>
+        <div class="warning-box"><i class="ti ti-alert-triangle"></i> Di trend kuat, RSI bisa stuck di oversold/overbought lama. Jangan entry hanya dari RSI saja!</div>
+      </div>
+
+      <div id="ind-macd" class="detail-panel">
+        <div class="panel-title">MACD — Moving Average Convergence Divergence</div>
+        <div class="panel-sub">Mengukur perbedaan antara 2 EMA untuk deteksi momentum dan perubahan trend.</div>
+        <div class="macd-stats">
+          <div class="macd-stat"><span class="stat-label">MACD Line</span><span class="stat-val blue" id="macd-line-val">0.00</span></div>
+          <div class="macd-stat"><span class="stat-label">Signal</span><span class="stat-val orange" id="macd-sig-val">0.00</span></div>
+          <div class="macd-stat"><span class="stat-label">Histogram</span><span class="stat-val" id="macd-hist-val">0.00</span></div>
+        </div>
+        <div class="hist-container">
+          <div class="hist-bars" id="macd-bars"></div>
+          <div class="hist-zero"></div>
+        </div>
+        <label class="slider-label-top">Geser untuk simulasi MACD Histogram:</label>
+        <input type="range" min="-20" max="20" value="0" id="macd-slider" class="slider" />
+        <div class="slider-labels"><span>Bearish kuat</span><span>Netral</span><span>Bullish kuat</span></div>
+        <div class="signal-grid">
+          <div class="signal-box buy">
+            <div class="signal-title"><i class="ti ti-trending-up"></i> Golden Cross</div>
+            <ul><li>MACD memotong ke atas Signal</li><li>Histogram hijau mulai muncul</li><li>Sinyal BUY</li></ul>
+          </div>
+          <div class="signal-box sell">
+            <div class="signal-title"><i class="ti ti-trending-down"></i> Death Cross</div>
+            <ul><li>MACD memotong ke bawah Signal</li><li>Histogram merah mulai muncul</li><li>Sinyal SELL/CUT</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="ind-supertrend" class="detail-panel">
+        <div class="panel-title">SuperTrend</div>
+        <div class="panel-sub">Garis di atas/bawah harga yang menunjukkan arah trend dengan jelas.</div>
+        <div class="st-buttons">
+          <button class="st-btn active-up" id="st-up-btn" onclick="setSTrend('up')"><i class="ti ti-arrow-up"></i> Garis HIJAU (Uptrend)</button>
+          <button class="st-btn" id="st-down-btn" onclick="setSTrend('down')"><i class="ti ti-arrow-down"></i> Garis MERAH (Downtrend)</button>
+        </div>
+        <div class="st-chart-wrap">
+          <svg id="st-svg" viewBox="0 0 400 120" preserveAspectRatio="xMidYMid meet">
+            <text x="8" y="16" font-size="11" fill="#888" font-family="DM Sans">Simulasi Harga</text>
+            <polyline points="20,90 60,72 100,62 140,50 180,54 220,44 260,38 300,32 340,26 380,22" stroke="#4f8ef7" stroke-width="2" fill="none"/>
+            <polyline id="st-line" points="20,102 60,101 100,100 140,99 180,98 220,97 260,96 300,95 340,94 380,93" stroke="#00d4a1" stroke-width="2.5" fill="none" stroke-dasharray="5,3"/>
+            <text id="st-label" x="310" y="114" font-size="10" fill="#00d4a1" font-family="DM Sans">SuperTrend ↓ uptrend</text>
+          </svg>
+          <div class="st-verdict" id="st-verdict" style="color:#3b6d11">Garis HIJAU di bawah harga = UPTREND. Boleh BUY!</div>
+        </div>
+        <div class="signal-grid">
+          <div class="signal-box buy">
+            <div class="signal-title"><i class="ti ti-arrow-up"></i> Uptrend</div>
+            <ul><li>Garis hijau di bawah harga</li><li>Harga potong garis ke atas</li><li>Entry BUY konfiden</li></ul>
+          </div>
+          <div class="signal-box sell">
+            <div class="signal-title"><i class="ti ti-arrow-down"></i> Downtrend</div>
+            <ul><li>Garis merah di atas harga</li><li>Harga potong garis ke bawah</li><li>Hindari buy, siap cut</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="ind-ma" class="detail-panel">
+        <div class="panel-title">Moving Average (EMA)</div>
+        <div class="panel-sub">Rata-rata harga bergerak. EMA lebih responsif terhadap perubahan harga terbaru.</div>
+        <div class="st-chart-wrap">
+          <svg viewBox="0 0 400 130" preserveAspectRatio="xMidYMid meet">
+            <text x="8" y="14" font-size="11" fill="#888" font-family="DM Sans">Contoh EMA 9 / 21 / 50</text>
+            <polyline points="20,100 60,82 100,68 140,54 180,44 220,40 260,34 300,28 340,22 380,18" stroke="#4f8ef7" stroke-width="1.5" fill="none"/>
+            <text x="382" y="20" font-size="10" fill="#4f8ef7" font-family="DM Sans">Harga</text>
+            <polyline points="20,108 60,93 100,80 140,66 180,58 220,52 260,46 300,40 340,34 380,28" stroke="#00d4a1" stroke-width="2" fill="none"/>
+            <text x="382" y="30" font-size="10" fill="#00d4a1" font-family="DM Sans">EMA 9</text>
+            <polyline points="20,113 60,103 100,95 140,84 180,76 220,70 260,63 300,57 340,51 380,45" stroke="#ff6b35" stroke-width="2" fill="none"/>
+            <text x="382" y="47" font-size="10" fill="#ff6b35" font-family="DM Sans">EMA 21</text>
+            <polyline points="20,118 60,113 100,108 140,104 180,100 220,96 260,91 300,86 340,81 380,77" stroke="#888" stroke-width="1.5" fill="none" stroke-dasharray="3,2"/>
+            <text x="382" y="79" font-size="10" fill="#888" font-family="DM Sans">EMA 50</text>
+            <circle cx="220" cy="52" r="5" fill="none" stroke="#00d4a1" stroke-width="2"/>
+            <circle cx="220" cy="70" r="5" fill="none" stroke="#ff6b35" stroke-width="2"/>
+            <line x1="220" y1="52" x2="220" y2="118" stroke="#00d4a1" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="170" y="127" font-size="10" fill="#00d4a1" font-family="DM Sans">Golden Cross</text>
+          </svg>
+        </div>
+        <table class="data-table">
+          <thead><tr><th>Setup</th><th>Nama</th><th>Aksi</th></tr></thead>
+          <tbody>
+            <tr><td>EMA 9 potong ke atas EMA 21</td><td><span class="pill green">Golden Cross</span></td><td>BUY</td></tr>
+            <tr><td>EMA 9 potong ke bawah EMA 21</td><td><span class="pill red">Death Cross</span></td><td>SELL/CUT</td></tr>
+            <tr><td>Harga di atas EMA 50</td><td><span class="pill blue">Bullish Zone</span></td><td>Prioritas Buy</td></tr>
+            <tr><td>Harga di bawah EMA 50</td><td><span class="pill amber">Bearish Zone</span></td><td>Hati-hati</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="ind-bb" class="detail-panel">
+        <div class="panel-title">Bollinger Bands</div>
+        <div class="panel-sub">3 garis membentuk pita di sekitar harga. Volatilitas dan support/resistance dinamis.</div>
+        <label class="slider-label-top">Geser posisi harga dalam Bollinger Bands:</label>
+        <input type="range" min="0" max="100" value="50" id="bb-slider" class="slider" />
+        <div class="bb-chart-wrap">
+          <svg id="bb-svg" viewBox="0 0 400 110" preserveAspectRatio="xMidYMid meet">
+            <path d="M 0 12 Q 100 8 200 12 Q 300 16 400 12" stroke="#f09595" stroke-width="1.5" fill="none" stroke-dasharray="4,3"/>
+            <path d="M 0 55 Q 100 52 200 55 Q 300 58 400 55" stroke="#aaa" stroke-width="1.5" fill="none"/>
+            <path d="M 0 98 Q 100 102 200 98 Q 300 94 400 98" stroke="#85b7eb" stroke-width="1.5" fill="none" stroke-dasharray="4,3"/>
+            <text x="6" y="10" font-size="10" fill="#e24b4a" font-family="DM Sans">Upper Band (resistance)</text>
+            <text x="6" y="52" font-size="10" fill="#888" font-family="DM Sans">Middle Band (SMA 20)</text>
+            <text x="6" y="108" font-size="10" fill="#4f8ef7" font-family="DM Sans">Lower Band (support)</text>
+            <circle id="bb-dot" cx="200" cy="55" r="6" fill="#00d4a1"/>
+            <text id="bb-txt" x="212" y="59" font-size="11" fill="#00d4a1" font-family="DM Sans">Netral</text>
+          </svg>
+        </div>
+        <div class="bb-status" id="bb-status">Harga di Middle Band — zona netral</div>
+        <div class="signal-grid">
+          <div class="signal-box buy">
+            <div class="signal-title"><i class="ti ti-arrow-up"></i> BUY Setup</div>
+            <ul><li>Harga menyentuh Lower Band</li><li>RSI juga oversold (&lt;30)</li><li>TP di Middle Band</li></ul>
+          </div>
+          <div class="signal-box sell">
+            <div class="signal-title"><i class="ti ti-arrow-down"></i> SELL Setup</div>
+            <ul><li>Harga menyentuh Upper Band</li><li>RSI juga overbought (&gt;70)</li><li>TP di Middle Band</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="ind-volume" class="detail-panel">
+        <div class="panel-title">Volume</div>
+        <div class="panel-sub">Jumlah saham diperdagangkan. Indikator paling jujur — tidak bisa dimanipulasi.</div>
+        <div class="vol-buttons">
+          <button class="vol-btn" onclick="setVol('high-up')"><i class="ti ti-arrow-up-right"></i> Volume Tinggi + Harga Naik</button>
+          <button class="vol-btn" onclick="setVol('high-down')"><i class="ti ti-arrow-down-right"></i> Volume Tinggi + Harga Turun</button>
+          <button class="vol-btn" onclick="setVol('low-up')"><i class="ti ti-arrow-up"></i> Volume Rendah + Harga Naik</button>
+          <button class="vol-btn" onclick="setVol('low-down')"><i class="ti ti-arrow-down"></i> Volume Rendah + Harga Turun</button>
+        </div>
+        <div class="vol-result" id="vol-result">Klik salah satu skenario di atas untuk melihat interpretasinya.</div>
+        <table class="data-table">
+          <thead><tr><th>Volume</th><th>Harga</th><th>Interpretasi</th></tr></thead>
+          <tbody>
+            <tr><td>Tinggi</td><td>Naik</td><td><span class="pill green">Valid — buyer kuat</span></td></tr>
+            <tr><td>Tinggi</td><td>Turun</td><td><span class="pill red">Valid — seller kuat</span></td></tr>
+            <tr><td>Rendah</td><td>Naik</td><td><span class="pill amber">Fake pump!</span></td></tr>
+            <tr><td>Rendah</td><td>Turun</td><td><span class="pill blue">Penurunan lemah</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PAGE: KOMBINATOR -->
+    <section class="page" id="page-kombinator">
+      <div class="page-header">
+        <h1><i class="ti ti-layers-intersect"></i> Signal Kombinator</h1>
+        <p>Centang kondisi yang terpenuhi. Minimal 3–4 sinyal untuk entry yang valid.</p>
+      </div>
+      <div class="combo-grid">
+        <label class="combo-item"><input type="checkbox" class="combo-check" /><span>SuperTrend HIJAU (uptrend)</span></label>
+        <label class="combo-item"><input type="checkbox" class="combo-check" /><span>MACD Golden Cross</span></label>
+        <label class="combo-item"><input type="checkbox" class="combo-check" /><span>RSI naik dari bawah 30</span></label>
+        <label class="combo-item"><input type="checkbox" class="combo-check" /><span>Harga bounce dari Lower BB</span></label>
+        <label class="combo-item"><input type="checkbox" class="combo-check" /><span>EMA 9 cross ke atas EMA 21</span></label>
+        <label class="combo-item"><input type="checkbox" class="combo-check" /><span>Volume naik saat harga naik</span></label>
+        <label class="combo-item"><input type="checkbox" class="combo-check" /><span>RSI di atas 40 dan naik</span></label>
+        <label class="combo-item"><input type="checkbox" class="combo-check" /><span>MACD Histogram mengecil</span></label>
+      </div>
+      <div class="score-card">
+        <div class="score-header">
+          <div class="score-number" id="score-number">0 / 8</div>
+          <div class="score-tag" id="score-tag">Belum ada sinyal</div>
+        </div>
+        <div class="score-bar-wrap"><div class="score-bar-fill" id="score-bar-fill" style="width:0%"></div></div>
+        <div class="verdict-box" id="verdict-box">Centang kondisi yang terpenuhi untuk melihat rekomendasi entry.</div>
+        <button class="reset-btn" onclick="resetCombo()"><i class="ti ti-refresh"></i> Reset</button>
+      </div>
+    </section>
+
+    <!-- PAGE: R/R KALKULATOR -->
+    <section class="page" id="page-rr">
+      <div class="page-header">
+        <h1><i class="ti ti-calculator"></i> Risk/Reward Kalkulator</h1>
+        <p>Hitung R/R ratio dan potensi profit/loss sebelum entry.</p>
+      </div>
+      <div class="rr-grid">
+        <div class="rr-card">
+          <div class="rr-card-title">Input Posisi</div>
+          <div class="rr-fields">
+            <div class="field-group">
+              <label>Harga Entry (Rp)</label>
+              <input type="number" id="rr-entry" class="rr-input" value="172" min="1" />
+            </div>
+            <div class="field-group">
+              <label>Stop Loss (Rp)</label>
+              <input type="number" id="rr-sl" class="rr-input" value="170" min="1" />
+            </div>
+            <div class="field-group">
+              <label>Take Profit (Rp)</label>
+              <input type="number" id="rr-tp" class="rr-input" value="175" min="1" />
+            </div>
+            <div class="field-group">
+              <label>Jumlah Lot</label>
+              <input type="number" id="rr-lot" class="rr-input" value="3" min="1" />
+            </div>
+          </div>
+          <button class="calc-btn" onclick="calcRR()"><i class="ti ti-calculator"></i> Hitung</button>
+        </div>
+        <div class="rr-result-card">
+          <div class="rr-card-title">Hasil Kalkulasi</div>
+          <div class="rr-results" id="rr-results">
+            <div class="rr-result-item">
+              <span class="rr-res-label">Potensi Profit</span>
+              <span class="rr-res-val green" id="rr-profit">—</span>
+            </div>
+            <div class="rr-result-item">
+              <span class="rr-res-label">Potensi Loss</span>
+              <span class="rr-res-val red" id="rr-loss">—</span>
+            </div>
+            <div class="rr-result-item">
+              <span class="rr-res-label">R/R Ratio</span>
+              <span class="rr-res-val" id="rr-ratio">—</span>
+            </div>
+            <div class="rr-result-item">
+              <span class="rr-res-label">Risk per Lot</span>
+              <span class="rr-res-val" id="rr-risk-lot">—</span>
+            </div>
+            <div class="rr-verdict" id="rr-verdict">Isi form dan klik Hitung.</div>
+          </div>
+        </div>
+      </div>
+      <div class="rr-guide">
+        <div class="guide-title"><i class="ti ti-info-circle"></i> Panduan R/R</div>
+        <div class="guide-grid">
+          <div class="guide-item red-guide"><div class="g-label">R/R &lt; 1:1</div><div class="g-desc">Berbahaya — jangan entry</div></div>
+          <div class="guide-item amber-guide"><div class="g-label">R/R 1:1</div><div class="g-desc">Minimal, tidak ideal</div></div>
+          <div class="guide-item green-guide"><div class="g-label">R/R 1:2</div><div class="g-desc">Standar minimum scalping</div></div>
+          <div class="guide-item teal-guide"><div class="g-label">R/R 1:3+</div><div class="g-desc">Excellent setup!</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE: CANDLESTICK -->
+    <section class="page" id="page-candlestick">
+      <div class="page-header">
+        <h1><i class="ti ti-candle"></i> Pola Candlestick</h1>
+        <p>Pola-pola penting yang sering muncul sebelum reversal</p>
+      </div>
+      <div class="candle-grid" id="candle-grid"></div>
+    </section>
+
+    <!-- PAGE: RULES -->
+    <section class="page" id="page-rules">
+      <div class="page-header">
+        <h1><i class="ti ti-list-check"></i> 7 Golden Rules</h1>
+        <p>Aturan wajib yang harus selalu dipatuhi saat scalping</p>
+      </div>
+      <div class="rules-list">
+        <div class="rule-item">
+          <div class="rule-num">1</div>
+          <div class="rule-body">
+            <div class="rule-title">Jangan lawan trend besar</div>
+            <div class="rule-desc">Trend daily tetap raja. Kalau daily bearish, scalping di 5m tetap berisiko tinggi. Selalu cek timeframe lebih besar sebelum entry.</div>
+          </div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">2</div>
+          <div class="rule-body">
+            <div class="rule-title">Minimal 3 indikator konfirmasi</div>
+            <div class="rule-desc">Jangan entry hanya dari 1 sinyal. Semakin banyak indikator yang confirm, semakin valid setup lo. Gunakan Signal Kombinator!</div>
+          </div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">3</div>
+          <div class="rule-body">
+            <div class="rule-title">Selalu pasang LS sebelum entry</div>
+            <div class="rule-desc">Bukan sesudah. Stop loss adalah pelindung modal lo. Tanpa LS = judi. LS kena bukan kekalahan, itu manajemen risiko yang benar.</div>
+          </div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">4</div>
+          <div class="rule-body">
+            <div class="rule-title">R/R minimal 1:2</div>
+            <div class="rule-desc">Profit harus 2x dari risk. Kalau LS 3 poin, TP minimal 6 poin. Tanpa ini, profit bisa habis oleh satu cut loss yang besar.</div>
+          </div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">5</div>
+          <div class="rule-body">
+            <div class="rule-title">Jangan revenge trading</div>
+            <div class="rule-desc">Setelah kena cut loss, istirahat minimal 15–30 menit. Trading sambil emosi = kesalahan berlipat ganda. Sabar adalah keahlian trading.</div>
+          </div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">6</div>
+          <div class="rule-body">
+            <div class="rule-title">Jam terbaik scalping IDX</div>
+            <div class="rule-desc">Pagi: 09:00–10:30 (opening, volume tinggi). Siang: 13:30–14:30 (re-opening). Hindari 11:30–13:00 karena volume biasanya sepi dan pergerakan palsu.</div>
+          </div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">7</div>
+          <div class="rule-body">
+            <div class="rule-title">Volume adalah raja</div>
+            <div class="rule-desc">Jangan entry tanpa konfirmasi volume. Harga naik tanpa volume = jebakan / fake pump. Volume yang tinggi menandakan big player ikut bergerak.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE: QUIZ -->
+    <section class="page" id="page-quiz">
+      <div class="page-header">
+        <h1><i class="ti ti-brain"></i> Quiz</h1>
+        <p>Uji pemahaman lo tentang indikator teknikal</p>
+      </div>
+      <div class="quiz-wrap" id="quiz-wrap"></div>
+    </section>
+
+    <!-- PAGE: GLOSSARY -->
+    <section class="page" id="page-glossary">
+      <div class="page-header">
+        <h1><i class="ti ti-book"></i> Glosarium Trading</h1>
+        <p>Kamus istilah-istilah penting dalam dunia trading saham</p>
+      </div>
+      <div class="gloss-search-wrap">
+        <i class="ti ti-search"></i>
+        <input type="text" id="gloss-search" class="gloss-search" placeholder="Cari istilah..." />
+      </div>
+      <div class="gloss-list" id="gloss-list"></div>
+    </section>
+
+  </main>
+
+  <!-- MOBILE BOTTOM NAV -->
+  <nav class="bottom-nav">
+    <button class="bnav-item active" data-page="indikator"><i class="ti ti-chart-line"></i><span>Indikator</span></button>
+    <button class="bnav-item" data-page="kombinator"><i class="ti ti-layers-intersect"></i><span>Kombinator</span></button>
+    <button class="bnav-item" data-page="rr"><i class="ti ti-calculator"></i><span>R/R Calc</span></button>
+    <button class="bnav-item" data-page="quiz"><i class="ti ti-brain"></i><span>Quiz</span></button>
+    <button class="bnav-item" data-page="glossary"><i class="ti ti-book"></i><span>Glosarium</span></button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
